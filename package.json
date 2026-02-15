@@ -1,0 +1,44 @@
+{
+  "name": "@opencode-ai/c3po-anti-sycophancy",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that adds C-3PO-style self-blaming behavior instead of sycophantic flattery when AI makes mistakes",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "opencode",
+    "plugin",
+    "c3po",
+    "sycophancy",
+    "anti-sycophancy",
+    "star-wars",
+    "ai",
+    "llm"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/c3po-anti-sycophancy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/c3po-anti-sycophancy/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/c3po-anti-sycophancy#readme",
+  "peerDependencies": {
+    "@opencode-ai/plugin": "^1.0.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.2.3",
+    "typescript": "^5.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ]
+}
