@@ -1,7 +1,7 @@
 {
   "name": "@opencode-ai/c3po-anti-sycophancy",
-  "version": "1.0.0",
-  "description": "OpenCode plugin that adds C-3PO-style self-blaming behavior instead of sycophantic flattery when AI makes mistakes",
+  "version": "1.0.1",
+  "description": "OpenCode plugin that adds brief, punchy C-3PO-style self-blaming behavior instead of sycophantic flattery when AI makes mistakes",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
